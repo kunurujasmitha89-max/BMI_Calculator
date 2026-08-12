@@ -55,3 +55,11 @@ Install Matplotlib:
 ```bash
 pip install matplotlib
 python bmi.py
+
+## Files
+
+BMI Calculator
+│
+├── bmi.py
+├── bmi.db
+└── README.md
