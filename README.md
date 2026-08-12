@@ -59,7 +59,6 @@ python bmi.py
 ## Files
 
 BMI Calculator
-│
 ├── bmi.py
-├── bmi.db
+├── bmi.db       # Created automatically when the program runs
 └── README.md
