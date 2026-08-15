@@ -75,11 +75,13 @@ python bmi.py
 
 ## Files
 
-OIBSIP_Python_Task2/
+```text
+OIBSIP_Project_Task2/
 │
 ├── bmi.py
-├── bmi.db       # Created automatically when the program runs
+├── bmi.db
 ├── README.md
 ├── bmi_calculator.png
 ├── bmi_history.png
 └── bmi_graph.png
+```
