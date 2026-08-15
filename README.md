@@ -2,6 +2,10 @@
 
 A Python-based BMI Calculator with a user-friendly Tkinter interface. The application calculates BMI, displays BMI categories, saves records, shows history, and visualizes BMI history through graphs.
 
+## Objective
+
+The objective of this project is to develop a user-friendly BMI Calculator using Python that calculates Body Mass Index based on the user's height and weight. The application also allows users to save BMI records, view their history, and visualize BMI data through graphs using SQLite and Matplotlib.
+
 ## Features
 
 - Calculate BMI using weight and height
