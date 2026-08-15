@@ -42,6 +42,20 @@ The objective of this project is to develop a user-friendly BMI Calculator using
 | 25 – 29.9 | Overweight |
 | 30 and above | Obese |
 
+## Screenshots
+
+### BMI Calculator
+
+![BMI Calculator](bmi_calculator.png)
+
+### BMI History
+
+![BMI History](bmi_history.png)
+
+### BMI Graph
+
+![BMI Graph](bmi_graph.png)
+
 ## Output
 
 The application provides:
@@ -56,13 +70,16 @@ The application provides:
 
 Install Matplotlib:
 
-```bash
 pip install matplotlib
 python bmi.py
 
 ## Files
 
-BMI Calculator
+OIBSIP_Python_Task2/
+│
 ├── bmi.py
 ├── bmi.db       # Created automatically when the program runs
-└── README.md
+├── README.md
+├── bmi_calculator.png
+├── bmi_history.png
+└── bmi_graph.png
